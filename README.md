@@ -42,9 +42,11 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [Pyt](https://github.com/python-security/pyt) - A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications.
 - [Detect Secrets](https://libraries.io/pypi/detect-secrets) - An enterprise friendly way of detecting and preventing secrets in code.
 
+- [PlySec](https://github.com/bloriner/plysec) - Local scanner that inventories cryptography in a codebase, flags broken primitives and hardcoded secrets, and exports a CycloneDX CBOM.
 ## Vulnerabilities and Security Advisories
 
 - [Safety](https://github.com/pyupio/safety) - Safety checks your installed dependencies for known security vulnerabilities.
+
 - [snyk Vulnerability DB](https://snyk.io/vuln?type=pip) - Commercial but free listing of known vulnerabilities in libraries.
 - [Common Vulnerabilities and Exposures](https://www.cvedetails.com/vulnerability-list/vendor_id-10210/product_id-18230/Python-Python.html) - Vulnerabilities that were assigned a CVE. Covers the language and packages.
 - [National Vulnerability Database](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=python&search_type=all) - Python known vulnerabilities in the National Vulnerability Database.
