@@ -35,6 +35,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [GuardRails](https://github.com/apps/guardrails) - A GitHub App that gives you instant security feedback in your Pull Requests.
 - [Hubble](https://github.com/hubblestack/hubble) - Hubble is a modular, open-source security compliance framework.
 - [Salus](https://github.com/coinbase/salus) - Multi purpose security scanning tool supporting Ruby, Node, Python and Go.
+- [VulnParse-Pin](https://github.com/QT-Ashley/VulnParse-Pin) - Offline-first Python vulnerability triage engine (CLI, GUI, TUI, and MCP server) that deduplicates multi-scanner findings, enriches with NVD/EPSS/KEV, computes minimum patch sets, and gates CI regressions.
 
 ## Static Code Analysis
 
