@@ -38,6 +38,8 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 
 ## Static Code Analysis
 
+- [PyKevlar](https://github.com/pykevlar/pykevlar) - Fast 15-core Rust + C Python 3.10-3.14 decompiler-exposure auditor (`pykevlar audit .`), ChaCha20 bytecode vaulting, native C transpilation, and anti-Frida/PEP 669 runtime protection.
+
 - [Bandit](https://github.com/PyCQA/bandit) - Bandit is a tool designed to find common security issues in Python code.
 - [Pyt](https://github.com/python-security/pyt) - A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications.
 - [Detect Secrets](https://libraries.io/pypi/detect-secrets) - An enterprise friendly way of detecting and preventing secrets in code.
