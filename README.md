@@ -82,7 +82,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [10 Common Security Gotchas in Python](https://hackernoon.com/10-common-security-gotchas-in-python-and-how-to-avoid-them-e19fbe265e03) - 10 common security gotchas in Python and how to avoid them.
 - [OWASP Python Security](http://www.pythonsecurity.org/) - Aims at creating a hardened version of python that makes it easier for developers to write applications more resilient to attacks and manipulations.
 - [Django Security](https://docs.djangoproject.com/en/2.1/topics/security/) - Overview of Django’s security features includes advice on securing a Django-powered site.
-- [Securing a Django app against SQL injection](https://eyalsec.com/research/securing-a-django-app-against-sql-injection) - The four places Django application code writes SQL text, the ORM methods that take a name from the request, and a regression test.
+- [SQL injection in Python](https://eyalsec.com/docs/python-sql-injection) - How SQL injection shows up in Django, Flask, FastAPI and DB-API code (`raw()`, `extra()`, `RawSQL`, `text()`, string-built `ORDER BY`), and how to find it, prove it and fix it.
 
 # Companies
 
